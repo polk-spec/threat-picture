@@ -1,0 +1,42 @@
+# Hourly refresh of the CISA/IPAWS sections of feeds.json on gh-pages.
+# Free: GitHub Actions on a public repo. Preserves every other feeds.json
+# section and never touches data.json (Grok's twice-daily AI brief).
+# Schedules are best-effort on GitHub (can run minutes late); :17 avoids the
+# top-of-hour rush. Commits to gh-pages only when a section actually changed.
+name: Hourly feeds refresh
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: feeds-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: alerts
+          path: backend
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+      - name: Refresh CISA/IPAWS sections of feeds.json
+        run: python3 backend/.github/scripts/fetch_feeds.py site/feeds.json
+      - name: Commit feeds.json to gh-pages if changed
+        working-directory: site
+        run: |
+          if git diff --quiet -- feeds.json; then
+            echo "feeds.json unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feeds.json
+          git commit -q -m "feeds: hourly CISA/IPAWS refresh"
+          git push -q origin HEAD:gh-pages
