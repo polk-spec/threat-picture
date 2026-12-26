@@ -155,6 +155,106 @@
     "dueDate": "2026-12-21",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+   },
+   {
+    "cve": "CVE-2026-155112",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+   },
+   {
+    "cve": "CVE-2026-151754",
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+   },
+   {
+    "cve": "CVE-2026-154269",
+    "vendor": "Drupal",
+    "product": "Core",
+    "name": "Drupal Core Missing Authorization Vulnerability",
+    "dateAdded": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   },
+   {
+    "cve": "CVE-2026-133146",
+    "vendor": "Ping Identity",
+    "product": "PingAM",
+    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "dateAdded": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+   },
+   {
+    "cve": "CVE-2022-32793",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+   },
+   {
+    "cve": "CVE-2022-26771",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+   },
+   {
+    "cve": "CVE-2024-3157",
+    "vendor": "Google",
+    "product": "Chromium",
+    "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+   },
+   {
+    "cve": "CVE-2026-120017",
+    "vendor": "SAP",
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+   },
+   {
+    "cve": "CVE-2025-29927",
+    "vendor": "Vercel",
+    "product": "Next.js",
+    "name": "Vercel Next.js Improper Authorization Vulnerability",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+   },
+   {
+    "cve": "CVE-2026-86934",
+    "vendor": "Claris",
+    "product": "FileMaker Server",
+    "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
    }
   ]
  },
@@ -211,7 +311,7 @@
   }
  ],
  "ipaws": {
-  "feedUpdated": "2026-12-26T12:36:31.154Z",
+  "feedUpdated": "2026-12-26T16:25:29.454416+00:00",
   "items": []
  },
  "cameras": {
@@ -4992,7 +5092,7 @@
    },
    {
     "id": "il",
-    "title": "Illinois – Metro East (IDOT)",
+    "title": "Illinois \u2013 Metro East (IDOT)",
     "keys": [
      "IDOT-8019-W",
      "IDOT-8019-E",
@@ -7114,7 +7214,7 @@
  },
  "shelters": {
   "items": [],
-  "source": "FEMA National Shelter System – open shelters",
+  "source": "FEMA National Shelter System \u2013 open shelters",
   "url": "https://gis.fema.gov/arcgis/rest/services/NSS/OpenShelters/FeatureServer/0"
  },
  "healthNews": {
@@ -7243,5 +7343,6 @@
     "source": "St. Louis Metropolitan Area (American Lung Association)"
    }
   ]
- }
+ },
+ "hourlyUpdated": "2026-12-26T16:25:29.454539+00:00"
 }
