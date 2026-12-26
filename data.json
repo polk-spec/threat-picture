@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "title": "Family Threat Picture — St. Louis Metro East",
+  "location": "St. Clair County, IL (St. Louis Metro East)",
+  "updated": "2026-12-26T07:05:08-06:00",
+  "overall": {
+    "level": "Elevated",
+    "summary": "Overall: Elevated, steady (calm locally Saturday morning after a minor M3.7 New Madrid earthquake 160 miles south in Tennessee, while US–Iran / Hormuz stays High and rising and Russian missile strikes on Kyiv killed 1 and injured at least 12). Locally, St. Clair County holds at Guarded with 0 active NWS alerts and 0 FEMA IPAWS alerts as of 7:00 AM CST Dec 26: today is partly sunny (52°F), tonight's rain chance dropped from 70% to 40% between 9 PM and 4 AM (low 37°F, light east wind 1–6 mph), and Sunday turns mostly sunny (48°F, Sunday night 29°F). Ameren Illinois is down to 8 customers out statewide with 0 in St. Clair County (MISO Normal), AirNow is AQI 41 (Good, PM2.5), roads are clear, and the Mississippi (2.77 ft) and Missouri (8.29 ft) rivers are well below flood stage.",
+    "topThreat": {
+      "id": "iran",
+      "level": "High",
+      "name": "US–Iran / Hormuz"
+    },
+    "localLevel": "Guarded",
+    "watchItem": "M3.7 earthquake struck near Ridgely, TN (New Madrid zone) at 4:10 AM CST (no local damage); 4 CISA KEV vulnerabilities due today (Dec 26); Kyiv strikes resumed after Christmas truce ended; 40% chance of rain tonight in St. Clair County."
+  },
+  "whatChanged": [
+    {
+      "date": "Dec 26 AM",
+      "title": "M3.7 earthquake strikes New Madrid Seismic Zone near Ridgely, TN",
+      "detail": "A USGS-reviewed M3.7 earthquake hit 2 km SSE of Ridgely, Tennessee at 4:10 AM CST (10:10 UTC) Dec 26 at 9.9 km depth (~160 miles south of St. Clair County), with 144 felt reports locally in the Bootheel/West TN area and no damage expected in the Metro East (USGS, Dec 26).",
+      "trend": "Rising"
+    },
+    {
+      "date": "Dec 26 AM",
+      "title": "Russian missile and drone strikes on Kyiv kill 1, injure at least 12",
+      "detail": "Shortly after the 48-hour Christmas ceasefire expired, Russian ballistic missiles and drones targeted Kyiv's heating, power, and water infrastructure early Saturday, killing 1 person and injuring at least 12 (The Guardian, Dec 26).",
+      "trend": "Rising"
+    },
+    {
+      "date": "Dec 26 AM",
+      "title": "Iran's IRGC claims four oil tankers hit naval mines near Hormuz since Friday",
+      "detail": "Iranian state media and the IRGC claimed four oil tankers struck naval mines near the Strait of Hormuz since early Friday (seven over two days); the claims remain independently unconfirmed amid ongoing shipping disruption and Brent crude holding above $90/bbl (Zee News / IRNA, Dec 26).",
+      "trend": "Rising"
+    },
+    {
+      "date": "Dec 26 AM",
+      "title": "Tonight's St. Clair County rain chance drops to 40% with lighter winds; 0 alerts",
+      "detail": "Zero active NWS alerts and zero FEMA IPAWS IL/MO alerts as of 7:00 AM CST Dec 26. Today is partly sunny (high 52°F), tonight's rain chance eased from 70% to 40% (9 PM–4 AM, low 37°F, light east wind 1–6 mph), followed by a sunny Sunday (48°F) and a 29°F freeze Sunday night (NWS St. Louis, Dec 26).",
+      "trend": "Falling"
+    },
+    {
+      "date": "Dec 26 AM",
+      "title": "Local grid and fuel steady; 4 CISA KEVs due today (Dec 26)",
+      "detail": "Ameren Illinois outages fell to 8 customers statewide (0 in St. Clair County; MISO Normal), AirNow is AQI 41 (Good, PM2.5), Mississippi (2.77 ft) and Missouri (8.29 ft) rivers are low, and East St. Louis regular gas eased 1¢ to $3.31/gal (AAA Dec 26). Four CISA KEVs (Quantum CatDV, Six Apart Movable Type) are due today.",
+      "trend": "Steady"
+    }
+  ],
+  "topActions": [
+    {
+      "title": "Confirm household Apple iOS/iPadOS devices are patched",
+      "detail": "CISA's Dec 25 deadline for actively exploited Apple iOS/iPadOS SQL injection (CVE-2026-145459) has passed; verify all household phones and tablets are updated, alongside today's Dec 26 KEV deadlines for any self-hosted/work systems."
+    },
+    {
+      "title": "Keep household vehicles above half full while Metro East gas sits at $3.31/gal",
+      "detail": "East St. Louis regular dipped to $3.31/gal and St. Louis MO is $2.90/gal (AAA Dec 26), a good window to stay topped off while Hormuz tanker incidents keep Brent above $90/bbl."
+    },
+    {
+      "title": "Quick earthquake & winter-night readiness check",
+      "detail": "Use this morning's M3.7 New Madrid tremor as a low-stress reminder to check flashlight batteries, shoes by the bed, and water storage; expect light rain tonight (40%, 37°F) and a 29°F freeze Sunday night."
+    }
+  ],
+  "threats": [
+    {
+      "id": "iran",
+      "name": "US–Iran war and Strait of Hormuz",
+      "category": "Global",
+      "level": "High",
+      "trend": "Rising",
+      "label": "developing",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "ABC News",
+      "summary": "Iran's IRGC claimed four oil tankers hit naval mines near the Strait of Hormuz since early Friday (seven over two days), though the incidents remain independently unconfirmed (Zee News / IRNA, Dec 26). Earlier AFP/Al-Monitor reporting noted shipping experts attribute recent Hormuz vessel damage to strikes rather than mines. U.S.–Iran tensions and Gulf shipping risks keep Brent crude above $90/bbl. Level High, Rising.",
+      "date": "Dec 26 AM",
+      "source": "https://english.zeenews.com/world/article-iran-strait-of-hormuz-7-oil-tankers-hit-naval-mines-explosions-irgc-warning-shipping-companies-3165855",
+      "actions": [
+        "Keep household vehicles at least half full and rotate stored fuel cans; Metro East regular is $3.31/gal (AAA Dec 26).",
+        "Maintain 2+ weeks of water, shelf-stable food, prescriptions, and essentials for a household; rotate normally without panic-buying.",
+        "Watch for any confirmed strait closure or wider Gulf energy shutdown, which would raise this to Severe."
+      ],
+      "lat": 26.57,
+      "lng": 56.25,
+      "type": "conflict"
+    },
+    {
+      "id": "ukr",
+      "name": "Russia–Ukraine war",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "BBC News",
+      "summary": "Russian ballistic missile and drone strikes hit Kyiv early Saturday just over an hour after the 48-hour Christmas ceasefire expired, targeting heating, power, and water infrastructure, killing 1 person and injuring at least 12 (The Guardian, Dec 26). Moscow ignored calls to extend the first of three planned holiday truces. Level Elevated, Rising.",
+      "date": "Dec 26 AM",
+      "source": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "actions": [
+        "Monitor whether renewed Russian strikes widen to energy infrastructure ahead of the next planned New Year pause.",
+        "Maintain standard household cyber hygiene and offline backup copies of essential records."
+      ],
+      "lat": 50.45,
+      "lng": 30.52,
+      "type": "conflict"
+    },
+    {
+      "id": "nato",
+      "name": "Russia–NATO tension and nuclear rhetoric",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "BBC News",
+      "summary": "NATO maintains heightened eastern-flank readiness amid ongoing hybrid risks and renewed Russian strikes on Kyiv following the end of the Christmas ceasefire (The Guardian, Dec 26; LA Times, Dec 21), with no reported change in nuclear posture. Level Elevated, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.latimes.com/world-nation/story/2026-12-21/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank",
+      "actions": [
+        "Maintain standard all-hazards household readiness (water, food, NOAA weather radio, shelter-in-place basics).",
+        "Rely on official alerts (NWS, DHS NTAS, FEMA IPAWS) rather than unverified social-media posts."
+      ],
+      "lat": 52.23,
+      "lng": 21.01,
+      "type": "conflict"
+    },
+    {
+      "id": "taiwan",
+      "name": "China–Taiwan pressure",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "Taiwan News",
+      "summary": "Taiwan's Ministry of National Defense tracked 7 PLA aircraft sorties (all 7 crossing the median line into the southwestern ADIZ), 8 PLAN vessels, and 5 official ships around Taiwan up to 6:00 a.m. UTC+8 on Dec 25 (Taiwan News / Taiwan Strait Watch, Dec 25). Activity remains routine pressure with no blockade or amphibious buildup. Level Elevated, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.taiwannews.com.tw/en/news/6492901",
+      "actions": [
+        "Keep routine household electronics and spare-parts readiness against potential Pacific supply-chain disruptions.",
+        "No immediate local action needed beyond monitoring."
+      ],
+      "lat": 24,
+      "lng": 119.5,
+      "type": "military"
+    },
+    {
+      "id": "fake",
+      "name": "Fake emergency alerts",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Steady",
+      "label": "assessment",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "Ready.gov",
+      "summary": "Active Strait of Hormuz tanker claims (with the U.S. publicly disputing Iranian mine claims on Dec 25), the end of the Ukraine Christmas truce, and holiday travel keep the risk of spoofed alerts and viral rumors elevated. Zero active FEMA IPAWS alerts for IL/MO as of 6:00 PM CST Dec 25. Level Elevated, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.ready.gov/alerts",
+      "actions": [
+        "Verify any dramatic alert against official NWS, FEMA IPAWS, and DHS NTAS feeds before acting or sharing.",
+        "Keep a battery-powered NOAA weather radio available for a household."
+      ],
+      "lat": 38.9,
+      "lng": -77.04,
+      "type": "cyber"
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber and infrastructure threats (CISA)",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "CISA KEV",
+      "summary": "Four CISA Known Exploited Vulnerabilities added Dec 23 reach their remediation deadline today, Dec 26: Quantum CatDV Server (CVE-2026-156442, CVE-2026-156441) and Six Apart Movable Type (CVE-2026-125615, CVE-2026-144980). Yesterday's Dec 25 deadline passed for actively exploited Apple iOS/iPadOS SQL injection (CVE-2026-145459) and ServiceNow (CVE-2026-138442). Level Elevated, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "actions": [
+        "Verify all household iPhones and iPads are patched against CVE-2026-145459 today (Dec 25 CISA KEV deadline).",
+        "Keep home router firmware current, use MFA on financial and email accounts, and maintain offline backups."
+      ],
+      "lat": 38.9,
+      "lng": -77.04,
+      "type": "cyber"
+    },
+    {
+      "id": "measles",
+      "name": "U.S. measles outbreak",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "CDC",
+      "summary": "CDC reports 9,210 confirmed U.S. measles cases in 2026 across 47 jurisdictions (including Illinois) as of Dec 17; weekly national updates resume Tuesday, Dec 29 after the federal holidays (CDC, checked Dec 26). Level Elevated, Rising.",
+      "date": "Dec 26 AM",
+      "source": "https://www.cdc.gov/measles/data-research/index.html",
+      "actions": [
+        "Verify MMR vaccination records for everyone in a household, especially ahead of holiday gatherings and travel.",
+        "Watch for fever, cough, and rash after crowded travel and call a clinic before walking in if symptoms appear."
+      ],
+      "lat": 43.78,
+      "lng": -88.79,
+      "type": "disease"
+    },
+    {
+      "id": "flu",
+      "name": "Seasonal influenza & respiratory viruses",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "CDC",
+      "summary": "Seasonal influenza and winter respiratory virus activity remain high nationally across Christmas gatherings, with CIDRAP noting 10 additional U.S. pediatric flu deaths in recent surveillance (CDC / CIDRAP, checked Dec 25). Level Elevated, Rising.",
+      "date": "Dec 26 AM",
+      "source": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
+      "actions": [
+        "Keep household fever reducers, electrolytes, rapid tests, and masks stocked for holiday week.",
+        "Practice hand hygiene and stay home or mask around vulnerable relatives if respiratory symptoms start."
+      ],
+      "lat": 39.83,
+      "lng": -98.58,
+      "type": "disease"
+    },
+    {
+      "id": "wx",
+      "name": "Local weather (St. Clair County)",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Falling",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "NWS St. Louis",
+      "summary": "Zero active NWS alerts and zero FEMA IPAWS IL/MO alerts for St. Clair County as of 7:00 AM CST Dec 26. Today is partly sunny (high near 52°F, south wind 6–9 mph). Tonight's rain chance dropped from 70% to 40% between 9 PM and 4 AM (low 37°F, light east wind 1–6 mph). Sunday is mostly sunny (48°F), dropping to 29°F Sunday night. Level Guarded, Falling.",
+      "date": "Dec 26 AM",
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.52&lon=-89.98",
+      "actions": [
+        "Expect gusty south winds tonight (low 35°F) and mild 52°F weather Saturday before rain arrives Saturday evening.",
+        "Plan for wet roads Saturday night (70% rain chance, gusts to 23 mph) and keep standard winter kits in household vehicles."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "weather"
+    },
+    {
+      "id": "nk",
+      "name": "North Korea",
+      "category": "Global",
+      "level": "Guarded",
+      "trend": "Falling",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "Yonhap News",
+      "summary": "No new North Korean missile tests or provocations reported on Dec 25; Yonhap (Dec 24) reported North Korean artillery and arms shipments to Russia have nearly halted as battlefield drone use shifts demand. Level Guarded, Falling.",
+      "date": "Dec 26 AM",
+      "source": "https://en.yna.co.kr/view/AEN20261224000951315",
+      "actions": [
+        "No immediate household action required beyond routine all-hazards readiness."
+      ],
+      "lat": 39.03,
+      "lng": 125.75,
+      "type": "nuclear"
+    },
+    {
+      "id": "terror",
+      "name": "U.S. terrorism advisory (DHS NTAS)",
+      "category": "National",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "DHS NTAS",
+      "summary": "Zero active DHS National Terrorism Advisory System (NTAS) bulletins or alerts as of Dec 26 AM (dhs.gov/ntas). Baseline vigilance remains advisable around crowded holiday venues. Level Guarded, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.dhs.gov/ntas/",
+      "actions": [
+        "Maintain normal situational awareness in crowded holiday shopping and transit areas; note exits on arrival.",
+        "Keep official local emergency alerts enabled on household phones."
+      ],
+      "lat": 38.9,
+      "lng": -77.04,
+      "type": "terrorism"
+    },
+    {
+      "id": "econ",
+      "name": "Economic, energy & supply chain stress",
+      "category": "National",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "AAA Gas Prices",
+      "summary": "AAA reports East St. Louis regular gas eased 1¢ to $3.31/gal on Dec 26 (IL statewide $3.50, St. Louis MO $2.90, down 10¢ week-over-week), even as Hormuz shipping tensions keep Brent crude above $90/bbl. No acute local supply disruptions reported. Level Guarded, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://gasprices.aaa.com/?state=IL",
+      "actions": [
+        "Keep household fuel tanks above half full while local pump prices ease ($3.32/gal Metro East, $2.90/gal St. Louis MO).",
+        "Maintain routine pantry rotation and a modest cash buffer without panic-buying."
+      ],
+      "lat": 39.83,
+      "lng": -98.58,
+      "type": "economy"
+    },
+    {
+      "id": "crime",
+      "name": "Local crime and public safety",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "Belleville News-Democrat",
+      "summary": "Routine Metro East public-safety coverage as of Dec 25 PM, including St. Clair County indictments (murder, carjacking, and a Fairview Heights MetroLink assault) and identification of a fourth Metro East pedestrian crash victim (Belleville News-Democrat, Dec 24–25). No unusual countywide safety emergency. Level Guarded, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.bnd.com/news/local/",
+      "actions": [
+        "Use extra caution for pedestrians at dusk and night during Christmas Eve travel, and keep vehicles locked with valuables out of sight.",
+        "Verify local emergency updates through St. Clair County EMA and municipal alerts."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "crime"
+    },
+    {
+      "id": "road",
+      "name": "Road and transport safety",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "MoDOT",
+      "summary": "MoDOT's holiday work-zone pause remains in effect across the St. Louis metro through Dec 30 with no major Metro East interstate closures reported as of 6:00 PM CST Dec 25. Watch for wet pavement and gusty winds Saturday night (70% rain chance). Level Guarded, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.modot.org/node/101441",
+      "actions": [
+        "Watch for pedestrians at dusk and gusty south crosswinds tonight during holiday travel.",
+        "Keep phone chargers, water, flashlight, and blankets in household vehicles ahead of Saturday night rain."
+      ],
+      "lat": 38.62,
+      "lng": -90.18,
+      "type": "transport"
+    },
+    {
+      "id": "gateway",
+      "name": "Granite City hospital on EMS bypass (Gateway Regional)",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "Advantage News",
+      "summary": "Gateway Regional Medical Center in Granite City remains on EMS ambulance diversion/bypass status, lengthening ambulance transport times in nearby Madison County and parts of the Metro East (checked Dec 25 PM). Level Guarded, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.advantagenews.com/news/local/diversion-status-declared-in-granite-city/article_a39bc99b-3820-4473-a7f7-6007e9e45f21.html",
+      "actions": [
+        "Know two alternate St. Clair County or St. Louis metro emergency departments in case nearby ER wait times lengthen.",
+        "Keep household first-aid supplies and prescription refills current over the holiday weekend."
+      ],
+      "lat": 38.7,
+      "lng": -90.15,
+      "type": "disease"
+    },
+    {
+      "id": "ebola",
+      "name": "DRC Ebola outbreak (Bundibugyo)",
+      "category": "Global",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "The Star / Africa CDC",
+      "summary": "Africa CDC's Dec 25 situation update reported 13,859 confirmed cases and 6,959 deaths (50.2% case fatality rate, 3,935 recoveries) in the 2026 Bundibugyo Ebola outbreak, with the DRC accounting for over 99% of cases and deaths. Zero U.S. cases; risk to U.S. households remains Low. Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.the-star.co.ke/news/2026-12-25-ebola-death-toll-reaches-6959-as-africa-cdc-calls-for-sustained-response",
+      "actions": [
+        "No local household action needed beyond monitoring international travel advisories."
+      ],
+      "lat": 1.5,
+      "lng": 29.5,
+      "type": "disease"
+    },
+    {
+      "id": "melioid",
+      "name": "Melioidosis (soil bacterium B. pseudomallei) in the U.S. Gulf Coast",
+      "category": "National",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "CDC",
+      "summary": "No new cases or geographic expansion beyond the U.S. Gulf Coast reported as of Dec 25 PM; risk in Illinois and Missouri remains Low. Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.cdc.gov/melioidosis/",
+      "actions": [
+        "No local action needed; use standard wound care if traveling to U.S. Gulf Coast areas."
+      ],
+      "lat": 30.39,
+      "lng": -88.89,
+      "type": "disease"
+    },
+    {
+      "id": "space",
+      "name": "Space weather (NOAA SWPC)",
+      "category": "National",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "NOAA SWPC",
+      "summary": "NOAA SWPC space weather scales are all quiet at R0 (radio blackouts), S0 (solar radiation), and G0 (geomagnetic storms) as of 7:01 AM CST Dec 26, with only a 5% minor R-scale probability forecast. Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.swpc.noaa.gov/noaa-scales-explanation",
+      "actions": [
+        "No household disruption expected from a minor G1 storm; keep standard power banks charged and offline backups current."
+      ],
+      "lat": 39.83,
+      "lng": -98.58,
+      "type": "space"
+    },
+    {
+      "id": "quake",
+      "name": "New Madrid & regional earthquakes",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Rising",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "USGS",
+      "summary": "A USGS-reviewed M3.7 earthquake struck 2 km SSE of Ridgely, Tennessee in the New Madrid Seismic Zone at 4:10 AM CST (10:10 UTC) Dec 26 at 9.9 km depth (~160 miles south of St. Clair County), generating 144 felt reports locally (max CDI 4.4) with no damage expected in the St. Louis Metro East (USGS, Dec 26). Five smaller M1.5–M2.4 regional tremors occurred over the prior week. Level Guarded, Rising.",
+      "date": "Dec 26 AM",
+      "source": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
+      "actions": [
+        "No immediate action needed in the Metro East from a M3.7 quake 160 miles south; expect possible minor aftershocks near the Bootheel/West TN.",
+        "Use the reminder to confirm household earthquake basics: shoes and flashlight by each bed, heavy furniture anchored, and 3+ days of water stored."
+      ],
+      "lat": 36.59,
+      "lng": -89.59,
+      "type": "earthquake"
+    },
+    {
+      "id": "river",
+      "name": "Mississippi & Missouri River flooding",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "NOAA NWPS",
+      "summary": "Regional rivers remain well below flood stage as of Dec 26 AM: Mississippi River at St. Louis is 2.77 ft (flood stage 30 ft), Missouri River at St. Charles is 8.29 ft (flood stage 25 ft), Kaskaskia River at New Athens is 68.78 ft (flood stage 79 ft), and Silver Creek near Mascoutah is 8.59 ft (NOAA NWPS, Dec 26). Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://water.noaa.gov/gauges/EADM7",
+      "actions": [
+        "No flood action needed; continue routine seasonal checks of sump pumps and basement drainage."
+      ],
+      "lat": 38.62,
+      "lng": -90.18,
+      "type": "flood"
+    },
+    {
+      "id": "grid",
+      "name": "Power grid & Ameren outages",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "Ameren",
+      "summary": "Ameren Illinois reports just 8 customers out statewide (down from 61 last evening) and 0 outages in St. Clair County; Ameren Missouri reports 12 customers out statewide (1 in St. Charles County), with MISO grid status Normal as of 7:01 AM CST Dec 26. Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://outagemap.ameren.com/",
+      "actions": [
+        "Keep flashlights, phone battery packs, and backup heat basics ready for cold nights, though grid conditions are normal."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "power"
+    },
+    {
+      "id": "air",
+      "name": "Air quality (St. Louis Metro)",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "AirNow",
+      "summary": "AirNow reports St. Louis Metropolitan Area air quality at AQI 41 (Good, primary pollutant PM2.5; Ozone AQI 22, PM10 AQI 10) as of 6:00 AM CST Dec 26, with no air quality action day. Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.airnow.gov/?city=St.%20Louis&state=MO&country=USA",
+      "actions": [
+        "Air quality is Good; normal outdoor activity is fine across the Metro East."
+      ],
+      "lat": 38.62,
+      "lng": -90.18,
+      "type": "air"
+    },
+    {
+      "id": "infra",
+      "name": "Regional military and critical infrastructure (public news)",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "assessment",
+      "checkedAt": "2026-12-25T18:05:00-06:00",
+      "sourceName": "DHS NTAS",
+      "summary": "Public reporting for regional military and critical infrastructure shows routine operations and training only, with no security alerts, closures, or public safety incidents as of Dec 26 AM. Level Low, Steady.",
+      "date": "Dec 26 AM",
+      "source": "https://www.dhs.gov/ntas/",
+      "actions": [
+        "No special security action needed for a household; check routine holiday traffic advisories.",
+        "Follow official St. Clair County EMA and DHS NTAS advisories if regional posture changes."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "military"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NWS forecast, St. Clair County (0 active alerts at 7:00 AM CST)",
+      "site": "weather.gov",
+      "date": "Dec 26 AM",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=38.52&lon=-89.98"
+    },
+    {
+      "title": "USGS M3.7 earthquake — 2 km SSE of Ridgely, TN (4:10 AM CST)",
+      "site": "earthquake.usgs.gov",
+      "date": "Dec 26 AM",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736"
+    },
+    {
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "site": "theguardian.com",
+      "date": "Dec 26",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    },
+    {
+      "title": "Iran claims 7 oil tankers hit mines near Strait of Hormuz in 2 days (unconfirmed)",
+      "site": "zeenews.com",
+      "date": "Dec 26",
+      "url": "https://english.zeenews.com/world/article-iran-strait-of-hormuz-7-oil-tankers-hit-naval-mines-explosions-irgc-warning-shipping-companies-3165855"
+    },
+    {
+      "title": "CISA Known Exploited Vulnerabilities Catalog (4 KEVs due Dec 26)",
+      "site": "cisa.gov",
+      "date": "Dec 26 AM",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "DHS National Terrorism Advisory System (0 active advisories)",
+      "site": "dhs.gov",
+      "date": "Dec 26 AM",
+      "url": "https://www.dhs.gov/ntas/"
+    },
+    {
+      "title": "CDC Measles Cases and Outbreaks (9,210 cases in 2026; next update Dec 29)",
+      "site": "cdc.gov",
+      "date": "Dec 26",
+      "url": "https://www.cdc.gov/measles/data-research/index.html"
+    },
+    {
+      "title": "AAA gas prices: IL $3.50, East St. Louis $3.31, St. Louis MO $2.90",
+      "site": "gasprices.aaa.com",
+      "date": "Dec 26",
+      "url": "https://gasprices.aaa.com/?state=IL"
+    },
+    {
+      "title": "NOAA SWPC space weather scales (R0/S0/G0)",
+      "site": "swpc.noaa.gov",
+      "date": "Dec 26 AM",
+      "url": "https://www.swpc.noaa.gov/noaa-scales-explanation"
+    },
+    {
+      "title": "NOAA NWPS gauge: Mississippi River at St. Louis (2.77 ft)",
+      "site": "water.noaa.gov",
+      "date": "Dec 26 AM",
+      "url": "https://water.noaa.gov/gauges/EADM7"
+    },
+    {
+      "title": "NOAA NWPS gauge: Missouri River at St. Charles (8.29 ft)",
+      "site": "water.noaa.gov",
+      "date": "Dec 26 AM",
+      "url": "https://water.noaa.gov/gauges/SCLM7"
+    },
+    {
+      "title": "Ameren outage map (8 IL / 12 MO out; 0 St. Clair; MISO Normal)",
+      "site": "ameren.com",
+      "date": "Dec 26 AM",
+      "url": "https://outagemap.ameren.com/"
+    },
+    {
+      "title": "AirNow St. Louis Metro (AQI 41 Good, PM2.5)",
+      "site": "airnow.gov",
+      "date": "Dec 26 AM",
+      "url": "https://www.airnow.gov/?city=St.%20Louis&state=MO&country=USA"
+    },
+    {
+      "title": "MoDOT St. Louis Holiday Work Zones (Dec 24–30)",
+      "site": "modot.org",
+      "date": "Dec 24",
+      "url": "https://www.modot.org/node/101441"
+    }
+  ]
+}
