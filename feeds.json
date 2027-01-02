@@ -155,6 +155,76 @@
     "dueDate": "2026-12-31",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+   },
+   {
+    "cve": "CVE-2026-155261",
+    "vendor": "Rocket Software",
+    "product": "Rocket Terminal Emulator",
+    "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+   },
+   {
+    "cve": "CVE-2026-156442",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+   },
+   {
+    "cve": "CVE-2026-156441",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+   },
+   {
+    "cve": "CVE-2026-125615",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   },
+   {
+    "cve": "CVE-2026-144980",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+   },
+   {
+    "cve": "CVE-2026-138442",
+    "vendor": "ServiceNow",
+    "product": "ServiceNow AI Platform",
+    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "dateAdded": "2026-12-22",
+    "dueDate": "2026-12-25",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+   },
+   {
+    "cve": "CVE-2026-145459",
+    "vendor": "Apple",
+    "product": "iOS and iPadOS",
+    "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+    "dateAdded": "2026-12-22",
+    "dueDate": "2026-12-25",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
    }
   ]
  },
@@ -211,7 +281,7 @@
   }
  ],
  "ipaws": {
-  "feedUpdated": "2027-01-02T09:33:07.904Z",
+  "feedUpdated": "2027-01-02T13:52:44.018883+00:00",
   "items": []
  },
  "cameras": {
@@ -4992,7 +5062,7 @@
    },
    {
     "id": "il",
-    "title": "Illinois – Metro East (IDOT)",
+    "title": "Illinois \u2013 Metro East (IDOT)",
     "keys": [
      "IDOT-8019-W",
      "IDOT-8019-E",
@@ -7114,7 +7184,7 @@
  },
  "shelters": {
   "items": [],
-  "source": "FEMA National Shelter System – open shelters",
+  "source": "FEMA National Shelter System \u2013 open shelters",
   "url": "https://gis.fema.gov/arcgis/rest/services/NSS/OpenShelters/FeatureServer/0"
  },
  "healthNews": {
@@ -7243,5 +7313,6 @@
     "source": "St. Louis Metropolitan Area (American Lung Association)"
    }
   ]
- }
+ },
+ "hourlyUpdated": "2027-01-02T13:52:44.019029+00:00"
 }
