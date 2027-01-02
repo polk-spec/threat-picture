@@ -243,6 +243,7 @@
         '<button type="button" class="em-big" data-em="evac">EVACUATE<small>' + esc(plan ? plan.name || "Plan" : "no plan saved") + "</small></button>" +
         '<button type="button" class="em-big" data-em="rally">RALLY POINTS<small>meet-up plan</small></button>' +
         '<button type="button" class="em-big" data-em="contacts">CONTACTS<small>family &amp; out-of-area</small></button>' +
+        '<a class="em-big" href="https://www.google.com/maps/" target="_blank" rel="noopener">FIND MY FAMILY<small>Google Maps location sharing</small></a>' +
         '<button type="button" class="em-big" data-em="radio">RADIO<small>NOAA &amp; family channels</small></button>' +
         '<a class="em-big em-911" href="tel:911">CALL 911<small>opens your phone dialer</small></a></div>';
     } else {
@@ -252,11 +253,28 @@
           : '<p>No family profiles yet. <button type="button" class="em-big em-safe" data-emsafe="me">ME: I\'M SAFE</button></p>') +
           '<p class="em-note">Recorded on this device only. Nobody is notified; tell your coordinator by call, text or radio.</p>' + lastChecks(fam);
       } else if (view === "alerts") {
-        body += "<h3>Active official alerts</h3>" + (al.list.length ? al.list.map(function (f) { var p = f.properties; return '<div class="em-alert"><b>' + esc(p.event) + "</b> · until " + esc(V2.ct(p.ends || p.expires)) + "<p>" + esc((p.instruction || p.headline || "").slice(0, 400)) + "</p></div>"; }).join("") : "<p>No active NWS alerts in the last saved copy.</p>") +
-          '<p class="em-note">' + (al.at ? (al.live ? "Live as of " : "Saved copy from ") + esc(V2.ct(al.at)) : "No saved alert data on this device yet.") + " Confirm with NOAA Weather Radio 162.550 MHz or local TV/radio.</p>";
+        var oa = d.officialAlerts || null, bt = d.updated ? V2.ct(d.updated) : "brief time unknown";
+        var srcRow = function(name, status, time, url){ return '<div class="em-alert"><b>'+esc(name)+'</b> · '+esc(status)+'<p>Source time: '+esc(time)+(url?' · <a href="'+esc(url)+'" target="_blank" rel="noopener">official source ↗</a>':'')+'</p></div>'; };
+        body += "<h3>Official alerts — all hazards</h3><p class='em-note'>Only official sources below. News and assessed threats are separate, further down — they never masquerade as official alerts.</p>";
+        body += "<h4>NWS weather</h4>" + (al.list.length ? al.list.map(function (f) { var p = f.properties; return '<div class="em-alert"><b>NWS · ' + esc(p.event) + "</b> · until " + esc(V2.ct(p.ends || p.expires)) + "<p>" + esc((p.instruction || p.headline || "").slice(0, 400)) + "</p></div>"; }).join("") : "<p>No active NWS alerts in the last saved copy.</p>") +
+          '<p class="em-note">' + (al.at ? (al.live ? "Live as of " : "Saved copy from ") + esc(V2.ct(al.at)) : "No saved alert data on this device yet.") + " Confirm with NOAA Weather Radio 162.550 MHz.</p>";
+        if (oa && oa.length) {
+          body += "<h4>Official crisis / cyber alerts</h4>" + oa.map(function(a){ return srcRow(a.source||"Official", a.title||a.status||"", a.time||bt, a.url); }).join("");
+        } else {
+          body += "<h4>Official crisis / cyber alerts</h4>" +
+            srcRow("DHS NTAS","No current advisory (as of last brief check)",bt,"https://www.dhs.gov/ntas") +
+            srcRow("CISA","Standing guidance: vigilance for Iranian state-sponsored/affiliated cyber activity vs US critical infrastructure; no coordinated US campaign in advisory",bt,"https://www.cisa.gov/news-events/cybersecurity-advisories") +
+            srcRow("FEMA / IPAWS","0 local IPAWS alerts at last brief check",bt,"https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system") +
+            srcRow("Illinois / St. Clair County EMA","No direct feed connected in app — check official EMA channels; brief checks only",bt,"https://www2.illinois.gov/iema") +
+            srcRow("Scott AFB","No public alert feed connected in app — official base channels only",bt,"https://www.scott.af.mil/");
+        }
+        var sev=(d.threats||[]).filter(function(t){return t.level==="Severe"});
+        body += "<h4>Assessed Severe threats — NOT official alerts</h4>" + (sev.length?sev.map(function(t){return '<div class="em-alert"><b>Assessed · '+esc(t.name)+'</b> · '+esc(t.level)+' '+esc(t.trend||"")+'<p>'+esc(t.sourceName||"")+' · checked '+esc(t.checkedAt?V2.ct(t.checkedAt):"")+'</p></div>'}).join(""):"<p>None assessed Severe in current brief.</p>");
       } else if (view === "shelter") {
-        body += "<h3>Shelter in place</h3><ol class='em-list'><li><b>Tornado:</b> lowest floor, interior room or basement, away from windows. Cover your head.</li><li><b>Chemical / radiation:</b> get inside, close windows and doors, turn off HVAC/fans, go to a central room. Stay tuned to officials.</li><li><b>Flash flood:</b> move to higher ground; never drive into water.</li><li><b>Active threat:</b> run, hide, fight. Silence phones.</li></ol>" +
-          '<p class="em-note">General guidance from Ready.gov and NWS. Follow instructions from officials first.</p>';
+        var sp = load("ftp-private-shelter", {});
+        body += "<h3>Shelter-in-Place Plan</h3><ol class='em-list'><li><b>Tornado:</b> lowest floor, interior room or basement, away from windows. Cover your head.</li><li><b>Chemical / radiation:</b> get inside, close windows and doors, turn off HVAC/fans, go to a central room. Stay tuned to officials.</li><li><b>Flash flood:</b> move to higher ground; never drive into water.</li><li><b>Active threat:</b> run, hide, fight. Silence phones.</li></ol>" +
+          [["Triggers",sp.triggers],["Tornado room",sp.tornado],["Hazmat seal room",sp.hazmat],["Winter / outage",sp.winter],["Headcount",sp.headcount],["Shutoffs",sp.shutoffs],["Supplies",sp.supplies],["Comms",sp.comms],["Annabelle",sp.annabelle],["24/72 hr",sp.duration],["All-clear",sp.allclear]].filter(function(r){return r[1]}).map(function(r){return "<p><b>"+esc(r[0])+":</b> "+esc(r[1])+"</p>"}).join("") +
+          '<p class="em-note">Your filled plan (device-only, edit in Prep → Shelter-in-Place). General guidance Ready.gov/NWS. Officials first; all-clear only from officials.</p>';
       } else if (view === "evac") {
         body += "<h3>Evacuation" + (plan ? ": " + esc(plan.name || "Plan") : "") + "</h3>" + (plan ? '<dl class="em-dl">' +
           [["Go when", plan.trigger], ["Destination", (plan.dests || []).map(function (x) { return x.name + (x.addr ? " — " + x.addr : ""); }).join("\n")], ["Primary route", plan.primary], ["Secondary route", plan.secondary], ["Meet at", plan.meet], ["Hospitals", plan.hospitals], ["Fuel", plan.fuel]]

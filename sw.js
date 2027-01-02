@@ -4,10 +4,10 @@
 // tiles/metro.pmtiles is never cached here; the Map tab's "Save metro map" button stores it in its own cache (ftp-offline-map).
 // Alerts: periodic background check (Chrome/Android installed app) + notification clicks. Rules in notify-rules.js.
 importScripts("notify-rules.js");
-var SHELL = "ftp-shell-v23";
+var SHELL = "ftp-shell-v34";
 var DATA = "ftp-data";
 var KEEP = [SHELL, DATA, "ftp-notify", "ftp-offline-map"];
-var ASSETS = ["./", "index.html", "app.css", "v2.css", "v2-health.js", "v2-core.js", "v2-family.js", "v2-comms.js", "v22.css", "v22-engine.js", "v22-core.js", "v22-map.js", "v22-ops.js", "loc.js", "app.js", "campl.js", "live.js", "prep.js", "map.js", "extras.js", "map-extras.js", "notify-rules.js", "severe.js", "prep2.js", "vault.js",
+var ASSETS = ["./", "index.html", "app.css", "v2.css", "v2-health.js", "v2-core.js", "v2-family.js", "v2-comms.js", "v22.css", "v22-engine.js", "v22-core.js", "v22-map.js", "v22-ops.js", "loc.js", "app.js", "campl.js", "live.js", "prep.js", "map.js", "extras.js", "map-extras.js", "notify-rules.js", "severe.js", "prep2.js", "vault.js", "household-horizon-clock.js", "search.js", "rally-defaults.js", "shelter-plan.js", "evac-defaults.js", "cardfix.css",
   "vendor/hls.min.js", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css", "vendor/protomaps/protomaps-leaflet.js", "vendor/pmtiles/pmtiles.js", "vendor/markercluster/leaflet.markercluster.js", "vendor/markercluster/MarkerCluster.css", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 var DATA_FILES = ["data.json", "feeds.json", "places.json", "evac.json", "cams-all.json"];
