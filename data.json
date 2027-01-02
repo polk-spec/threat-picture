@@ -1,0 +1,724 @@
+{
+  "schemaVersion": 1,
+  "title": "Family Threat Picture — St. Louis Metro East",
+  "location": "St. Clair County, IL (St. Louis Metro East)",
+  "updated": "2027-01-02T07:05:00-06:00",
+  "overall": {
+    "level": "High",
+    "topThreat": {
+      "id": "iran",
+      "level": "Severe",
+      "name": "US–Iran / Hormuz"
+    },
+    "localLevel": "Guarded",
+    "summary": "Overall: High, steady (the Iran war is still rising). Overnight the US and Israel widened strikes across Iran, and Iran fired missiles and drones at US bases in several Gulf states; 12 people were killed by debris in Riyadh (AP, Jan 2). Iran barred tankers from its Gulf terminals and says ports, oil terminals and undersea cables are now targets (Reuters, Jan 2). Oil jumped nearly 8% in weekend trading. Still no active DHS NTAS bulletin. Russia resumed large strikes on Ukraine. Locally the St. Louis Metro East is quiet: 0 NWS and 0 FEMA IPAWS alerts at 7 AM CST, rain likely Sunday night, almost no Ameren outages, AQI 66, rivers low.",
+    "watchItem": "Oil and fuel prices when markets reopen; Iranian strikes on Gulf oil or shipping; any new NTAS bulletin; Iran-linked cyber or scam waves."
+  },
+  "whatChanged": [
+    {
+      "date": "Jan 2 AM",
+      "title": "Iran retaliates against US bases across the Gulf",
+      "detail": "US–Israeli strikes hit at least 27 Iranian provinces; Iran fired missiles and drones at US bases in several Gulf states; 12 killed by debris in Riyadh; Iran reports nearly 100 dead (AP, Jan 2). Iran stays Severe, Rising.",
+      "trend": "Rising"
+    },
+    {
+      "date": "Jan 2 AM",
+      "title": "Tanker ban and wider Iranian target list push oil higher",
+      "detail": "Iran barred tankers from its Gulf terminals and added ports, oil terminals and undersea cables to its targets (Reuters). WTI up nearly 8% in weekend trading; $100 oil possible (Reuters). IL regular $3.60 (AAA).",
+      "trend": "Rising"
+    },
+    {
+      "date": "Jan 2 AM",
+      "title": "No NTAS bulletin; White House releases Iran plotting assessment",
+      "detail": "DHS feed empty at 7 AM CST; declassified NCTC assessment says Iran widened plotting against US officials and facilities. Terrorism stays Elevated, Rising.",
+      "trend": "Rising"
+    },
+    {
+      "date": "Jan 2 AM",
+      "title": "Russia resumes large strikes on Ukraine",
+      "detail": "107 drones and aircraft overnight; Sumy apartment block hit (Kyiv Post). Ukraine trend now Rising.",
+      "trend": "Rising"
+    },
+    {
+      "date": "Jan 2 AM",
+      "title": "Local: quiet; rain Sunday night",
+      "detail": "0 NWS/IPAWS alerts; gusts near 30 mph and rain Sunday night. Ameren IL 20 out. AQI 66. Mississippi 2.7 ft."
+    }
+  ],
+  "topActions": [
+    {
+      "title": "Top off fuel and key supplies calmly today or tomorrow",
+      "detail": "Oil jumped nearly 8% in weekend trading and may open sharply higher; fill vehicles and refresh two weeks of food, water and medicine without panic buying. IL regular is $3.60 (AAA, Jan 2)."
+    },
+    {
+      "title": "Rely on official alerts and verify claims",
+      "detail": "Claims about leaders killed, attacks and US targets are often wrong early. Watch DHS NTAS, NWS and local officials; ignore scam donation appeals and fake emergency texts."
+    },
+    {
+      "title": "Tighten cyber hygiene and keep the comms plan ready",
+      "detail": "Update devices and routers, use multi-factor sign-in, keep some cash, and confirm how household members reach each other if phones or internet are disrupted."
+    }
+  ],
+  "threats": [
+    {
+      "id": "iran",
+      "name": "US–Iran war and Strait of Hormuz",
+      "category": "Global",
+      "level": "Severe",
+      "trend": "Rising",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "Stars and Stripes",
+      "summary": "Overnight into Saturday Jan 2 the US and Israel struck targets in at least 27 of Iran's 31 provinces, including nuclear, missile and suspected chemical weapons sites; Iran's atomic agency said the Fordow enrichment plant was hit with no radiation risk to residents (Iran International, citing the NYT, Jan 2). Iran's health ministry said nearly 100 people were killed and 389 wounded (AP, Jan 2). Iran's Revolutionary Guards fired missiles and drones at US bases and facilities in several Gulf states; in Riyadh 12 people were killed by falling missile debris (AP, Jan 2). Iran barred tankers from berthing at Gulf and Gulf of Oman terminals, and a senior official told Reuters Tehran has added ports, oil terminals and undersea internet infrastructure to its target list (Jan 2). Pentagon figures: 25 US service members have died in the war, 11 from hostile action (Stars and Stripes, Jan 2). Level Severe, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+      "actions": [
+        "Expect fuel and price jumps when oil markets reopen; top off vehicles and key supplies calmly, no hoarding.",
+        "Follow official sources (DHS, NWS, local officials) and wait for confirmation before acting on claims about attacks.",
+        "Keep phones charged and review the household communication plan."
+      ],
+      "lat": 26.57,
+      "lng": 56.25,
+      "type": "conflict",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "cuba",
+      "name": "US–Cuba military escalation",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "date": "Jan 1 PM",
+      "sourceName": "Foreign Policy Journal",
+      "source": "https://www.foreignpolicyjournal.com/2027/01/01/trump-warns-cuba-strike-is-not-over-as-havana-waits-for-washingtons-next-move/",
+      "summary": "Cuba's deputy foreign minister said 'serious and responsible dialogue' with the US is possible (Al Jazeera, Jan 1), while the President warned 'if they don't provide the right answer, we're not done yet' as Secretary of State Rubio prepares calls to Cuban officials (Foreign Policy Journal, Jan 1). Level Elevated, Steady.",
+      "actions": [
+        "Expect more scam texts, fake alerts and misinformation around the strike; verify through official channels before sharing.",
+        "Keep the usual household preps current; no special action for the St. Louis area has been advised.",
+        "Watch Tuesday's UN sessions and any Cuban retaliation, migration surge, or Florida-area disruptions."
+      ],
+      "lat": 23.14,
+      "lng": -82.36,
+      "type": "conflict",
+      "updatedAt": "2026-12-31T18:20:00-06:00"
+    },
+    {
+      "id": "ukr",
+      "name": "Russia–Ukraine war",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "Kyiv Post",
+      "summary": "Russia resumed long-range strikes right after the New Year truce ended, launching 107 drones and aircraft overnight into Jan 2, of which Ukraine said 92 were downed or suppressed; a drone hit an apartment block in the Sumy region, injuring 11 (Kyiv Post, Jan 2). Level Elevated, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://www.kyivpost.com/post/94366",
+      "actions": [
+        "No direct local impact; monitor for escalation involving NATO airspace or cyber spillover.",
+        "Keep standard household backup power, lighting, and offline comms ready as general winter preparedness."
+      ],
+      "lat": 50.45,
+      "lng": 30.52,
+      "type": "conflict",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "nato",
+      "name": "Russia–NATO tension and nuclear rhetoric",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "The Insider",
+      "summary": "NATO Secretary General Mark Rutte said Dec 30 the alliance is preparing for a possible Russian nuclear weapon deployment in orbit (The Insider, Dec 31). Poland's prime minister warned Dec 30 that Moscow is trying to divide allies over airspace incursions (Japan Times, Dec 30). No new incursions reported this run. Level Elevated, Steady.",
+      "date": "Dec 31 PM",
+      "source": "https://theins.press/en/news/301258",
+      "actions": [
+        "Keep household shelter-in-place basics (interior basement area, NOAA weather radio, 72-hour water/food kit) maintained as routine readiness.",
+        "Rely on official FEMA/DHS/NWS channels rather than social media for any escalation claims."
+      ],
+      "lat": 52.23,
+      "lng": 21.01,
+      "type": "conflict",
+      "updatedAt": "2026-12-31T18:20:00-06:00"
+    },
+    {
+      "id": "taiwan",
+      "name": "China–Taiwan pressure",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Falling",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "Reuters",
+      "summary": "In his New Year's Eve address Dec 31, Xi Jinping called on Taiwan to promote peaceful relations and 'reunification', a softer tone than in previous years (Reuters, Dec 31). No new large drills reported this run. Level Elevated, Falling.",
+      "date": "Dec 31 PM",
+      "source": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/",
+      "actions": [
+        "No immediate local action required; maintain normal household supplies of electronics, batteries, and prescriptions to buffer any future semiconductor or shipping disruptions."
+      ],
+      "lat": 24,
+      "lng": 119.5,
+      "type": "military",
+      "updatedAt": "2026-12-31T18:20:00-06:00"
+    },
+    {
+      "id": "fake",
+      "name": "Fake emergency alerts",
+      "category": "Global",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "developing",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "Times of Israel",
+      "summary": "Developing: Israeli sources claimed Iran's supreme leader and its Revolutionary Guards chief were killed in an overnight strike; Iran denies it and the claim is unconfirmed (Times of Israel live blog, Jan 2). Casualty counts from Iran 'could not be independently verified' (Iran International, Jan 2). AI assessment: expect false claims, fake videos and scam appeals in the first days; verify before sharing. Level Elevated, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+      "actions": [
+        "Verify emergency alerts against official NWS, FEMA IPAWS, or local emergency management before acting or sharing.",
+        "Use an agreed household codeword or callback to verify urgent calls or texts requesting money or sudden travel."
+      ],
+      "lat": 38.9,
+      "lng": -77.04,
+      "type": "cyber",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber and infrastructure threats (CISA)",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "CISA",
+      "summary": "A senior Iranian official told Reuters Tehran added undersea internet infrastructure to its target list (Jan 2). CISA's Iran threat page lists earlier advisories on Iran-affiliated actors targeting exposed industrial controllers. No new CISA advisory since Dec 31 (CISA feed, 7 AM CST Jan 2); recent Known Exploited Vulnerabilities include HaloPSA (due Jan 3) and Trellix HX Console (due Jan 2). AI assessment: expect Iran-linked hacking, phishing and scam waves. Level Elevated, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://www.cisa.gov/topics/cyber-threats-and-advisories/advanced-persistent-threats/iran",
+      "actions": [
+        "Install device and router updates and turn on multi-factor sign-in.",
+        "Verify 'emergency' texts, calls and donation appeals before acting.",
+        "Keep some cash and a paper list of key contacts in case card or phone systems fail."
+      ],
+      "lat": 38.9,
+      "lng": -77.04,
+      "type": "cyber",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "measles",
+      "name": "U.S. measles outbreak",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "CIDRAP (CDC data)",
+      "summary": "CDC reported 9,934 confirmed U.S. measles cases and 23 deaths in 2026 as of Dec 29, up from 9,210 on Dec 18 and more than four times 2025; only five states reported none (CIDRAP, Dec 29; LA Times, Dec 30). The U.S. lost elimination status in November. Level Elevated, Rising.",
+      "date": "Dec 31 AM",
+      "source": "https://www.cidrap.umn.edu/measles/us-measles-total-nears-10000-cases",
+      "actions": [
+        "Confirm everyone in the household is up to date on MMR vaccination, especially before travel or large indoor gatherings.",
+        "Watch for fever followed by a spreading rash after exposure and call ahead before visiting a clinic or ER."
+      ],
+      "lat": 43.78,
+      "lng": -88.79,
+      "type": "disease",
+      "updatedAt": "2026-12-31T07:20:00-06:00"
+    },
+    {
+      "id": "flu",
+      "name": "Seasonal influenza & respiratory viruses",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "CDC FluSight",
+      "summary": "CDC estimates at least 12 million flu illnesses, 170,000 hospitalizations and 9,700 deaths this season (CIDRAP, Dec 29). FluSight's Dec 28 forecast gives a 55% chance of more increases in weekly flu admissions through the week ending Jan 9 (CDC; CIDRAP). No newer national data this holiday run. Level Elevated, Rising.",
+      "date": "Dec 29",
+      "source": "https://www.cdc.gov/flu-forecasting/data-vis/current-week.html",
+      "actions": [
+        "Keep OTC fever/cold supplies, electrolytes, tissues, and a working thermometer stocked at home.",
+        "Wash hands frequently after public outings and stay home if symptomatic to avoid spreading illness."
+      ],
+      "lat": 39.83,
+      "lng": -98.58,
+      "type": "disease",
+      "updatedAt": "2026-12-31T18:20:00-06:00"
+    },
+    {
+      "id": "terror",
+      "name": "U.S. terrorism advisory (DHS NTAS)",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "assessment",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "DHS NTAS",
+      "summary": "The DHS NTAS feed showed no active bulletin at 7 AM CST Jan 2. The White House released a declassified National Counterterrorism Center assessment (dated Dec 1, 2026) saying Iran has widened plotting abroad against US officials, US military facilities, Jewish and Israeli organizations and dissidents (Ukrainska Pravda, citing whitehouse.gov, Jan 2). AI assessment: the risk of retaliation in the US, including by lone actors, is raised; no specific threat to the St. Louis area has been reported. Level Elevated, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://www.dhs.gov/ntas/",
+      "actions": [
+        "Stay alert in crowds and know two exits at public events.",
+        "Report suspicious activity to local police (If You See Something, Say Something).",
+        "Watch for any new NTAS bulletin."
+      ],
+      "lat": 38.9,
+      "lng": -77.04,
+      "type": "terrorism",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "econ",
+      "name": "Economic, energy & supply chain stress",
+      "category": "National",
+      "level": "Elevated",
+      "trend": "Rising",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "Reuters via Euronext",
+      "summary": "US WTI crude jumped nearly 8% in weekend trading on broker IG's platform; analysts expect oil to open sharply higher Monday, and Eurasia Group said prices are 'likely to spike to $100 or higher' (Reuters, Jan 2). Brent settled at $90.33 on Dec 31. Illinois regular gasoline averages $3.60 (AAA, Jan 2); the East St. Louis area is $3.52, up from $3.31 a week ago. Level Elevated, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://live.euronext.com/en/financial-news/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices",
+      "actions": [
+        "Fill vehicle tanks and any safely stored fuel before Sunday if convenient.",
+        "Keep two weeks of food, water and medicine on hand.",
+        "Avoid panic buying; buy steadily."
+      ],
+      "lat": 39.83,
+      "lng": -98.58,
+      "type": "economy",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "nk",
+      "name": "North Korea",
+      "category": "Global",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "The Defense Post",
+      "summary": "Kim Jong Un said two new ICBM units will go on combat duty in January (The Defense Post, Dec 30; Zona Militar, Jan 1) and claimed a successful missile-interception test (NK News, Jan 1). No new launch reported. Level Guarded, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/",
+      "actions": [
+        "No local action required beyond routine monitoring and standard household readiness."
+      ],
+      "lat": 39.03,
+      "lng": 125.75,
+      "type": "nuclear",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "crime",
+      "name": "Local crime and public safety",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "First Alert 4",
+      "summary": "St. Louis police logged 691 shootings, shots-fired calls or ShotSpotter activations over the New Year holiday (First Alert 4, Jan 2). Nearby, Belleville police arrested a suspect in the Dec 31 shooting that seriously injured one person (BND, Jan 1). Level Guarded, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://www.firstalert4.com/2027/01/02/its-just-not-safe-st-louis-neighbors-describe-new-years-spent-indoors-due-celebratory-gunfire/",
+      "actions": [
+        "Stay indoors around midnight and keep away from windows if gunfire is heard.",
+        "Keep pets inside tonight; fireworks cause runaways.",
+        "Report celebratory gunfire to 911 when safe."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "crime",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "road",
+      "name": "Road and transport safety",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "NWS St. Louis",
+      "summary": "The fog mention is gone from the latest NWS forecast for St. Clair County; tonight is mostly cloudy, low around 41°F, with a slight (20%) chance of drizzle late Saturday night (NWS, Jan 1). Holiday-weekend traffic may still include impaired drivers. Level Guarded, Steady.",
+      "date": "Jan 1 PM",
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.52&lon=-89.98",
+      "actions": [
+        "Slow down and use low beams in fog tonight and Saturday morning.",
+        "Move over for stopped emergency vehicles (Scott's Law).",
+        "Plan a sober ride for any New Year's Day gatherings."
+      ],
+      "lat": 38.62,
+      "lng": -90.18,
+      "type": "transport",
+      "updatedAt": "2026-12-31T18:20:00-06:00"
+    },
+    {
+      "id": "gateway",
+      "name": "Granite City hospital on EMS bypass (Gateway Regional)",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "verified",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "EMS1 / Advantage News",
+      "summary": "No update found this run on Gateway Regional Medical Center (Granite City) EMS bypass status since November reporting (Advantage News Nov 11; STLPR Nov 10). Treat it as possibly still on ambulance diversion; its ER had remained open to walk-ins. Level Guarded, Steady.",
+      "date": "Dec 31 AM",
+      "source": "https://www.ems1.com/hospital/ill-hospital-diverts-ambulances-amid-staffing-crisis",
+      "actions": [
+        "Know alternative nearby emergency rooms and urgent care options in St. Clair County and the St. Louis metro.",
+        "Keep a stocked household first-aid kit and current medication list accessible."
+      ],
+      "lat": 38.7,
+      "lng": -90.15,
+      "type": "disease",
+      "updatedAt": "2026-12-31T07:20:00-06:00"
+    },
+    {
+      "id": "quake",
+      "name": "New Madrid & regional earthquakes",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "USGS",
+      "summary": "No earthquakes of M1.5 or larger within 300 km of the New Madrid zone since the last brief (USGS query, 7 AM CST Jan 2); the largest in the past two days was M2.3 near Ridgely, TN at 8:29 PM CST Dec 31. The zone remains a long-term hazard. Level Guarded, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://earthquake.usgs.gov/earthquakes/map/",
+      "actions": [
+        "Keep shoes and a flashlight near beds, know how to shut off gas and water, and review Drop, Cover, and Hold On."
+      ],
+      "lat": 36.59,
+      "lng": -89.59,
+      "type": "earthquake",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "infra",
+      "name": "Regional military and critical infrastructure (public news)",
+      "category": "Local",
+      "level": "Guarded",
+      "trend": "Rising",
+      "label": "assessment",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "DHS NTAS",
+      "summary": "AI assessment from public news: Iran's Revolutionary Guards struck US bases in several Gulf states on Jan 2 (AP; Stars and Stripes), and a declassified US assessment says Iran has targeted US military facilities abroad. Military and critical infrastructure sites nationwide may raise security, which can mean gate delays or more visible patrols. No regional security incident, lockdown or public warning in the St. Louis Metro East was found this run. Level Guarded, Rising.",
+      "date": "Jan 2 AM",
+      "source": "https://www.dhs.gov/ntas/",
+      "actions": [
+        "No special action needed; follow standard road and local emergency alert channels."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "military",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "wx",
+      "name": "Local weather (St. Clair County)",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "NWS St. Louis",
+      "summary": "No active NWS alerts for St. Clair County or the St. Louis metro zones at 7 AM CST Jan 2, and 0 FEMA IPAWS messages for IL/MO. Today mostly cloudy, high near 52°F; tonight low around 38°F. Sunday 50% chance of drizzle, high 53°F, southeast gusts to 28 mph; Sunday night rain showers likely (100%), gusts to 29 mph, low 49°F; Monday high near 61°F (NWS, Jan 2). Level Low, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://forecast.weather.gov/MapClick.php?lat=38.52&lon=-89.98",
+      "actions": [
+        "No weather action needed; mild through the holiday weekend.",
+        "Keep a NOAA weather radio and phone alerts on.",
+        "Check the forecast before weekend travel; rain chances return Saturday night."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "weather",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "ebola",
+      "name": "DRC Ebola outbreak (Bundibugyo)",
+      "category": "Global",
+      "level": "Low",
+      "trend": "Rising",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "UN News",
+      "summary": "More than 14,000 confirmed Ebola (Bundibugyo) cases and 7,184 deaths have been recorded across eight provinces of DR Congo (UN News, Dec 30; Africa CDC via CIDRAP, Dec 29). No new figures this holiday run. Risk to US households remains very low. Level Low, Rising.",
+      "date": "Dec 30",
+      "source": "https://news.un.org/en/story/2026/12/1169090",
+      "actions": [
+        "No local action required; monitor CDC travel advisories only if planning international travel to Central Africa."
+      ],
+      "lat": 1.5,
+      "lng": 29.5,
+      "type": "disease",
+      "updatedAt": "2026-12-31T18:20:00-06:00"
+    },
+    {
+      "id": "melioid",
+      "name": "Melioidosis (soil bacterium B. pseudomallei) in the U.S. Gulf Coast",
+      "category": "National",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "CDC NNDSS / Melioidosis Surveillance",
+      "summary": "No CDC, IDPH or Missouri DHSS report of B. pseudomallei or locally acquired melioidosis in Illinois or Missouri was found this run; the UC Davis health-news feed has no new item (box feed Dec 31). Stays Low per standing rule. Level Low, Steady.",
+      "date": "Dec 31 AM",
+      "source": "https://www.cdc.gov/melioidosis/php/surveillance/index.html",
+      "actions": [
+        "No local action needed in Illinois or Missouri; follow standard wound hygiene when traveling to Gulf Coast areas."
+      ],
+      "lat": 30.39,
+      "lng": -88.89,
+      "type": "disease",
+      "updatedAt": "2026-12-31T07:20:00-06:00"
+    },
+    {
+      "id": "space",
+      "name": "Space weather (NOAA SWPC)",
+      "category": "National",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "NOAA SWPC",
+      "summary": "NOAA SWPC (issued 6:30 AM CST Jan 2): highest Kp in the past 24 hours was 4, below storm levels; no G1 or greater storms, S1 radiation storms (1%) or R3+ radio blackouts (1%) expected through Jan 4. Level Low, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://www.swpc.noaa.gov/products/3-day-forecast",
+      "actions": [
+        "No action needed; normal GPS, grid, and communications conditions."
+      ],
+      "lat": 39.83,
+      "lng": -98.58,
+      "type": "space",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "river",
+      "name": "Mississippi & Missouri River flooding",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "NWS/USGS gauges",
+      "summary": "Rivers are low: Mississippi at St. Louis 2.67 ft at 6:30 AM CST Jan 2 (flood stage 30 ft); Kaskaskia at New Athens 68.8 ft (flood stage 79 ft); Silver Creek near Mascoutah 8.4 ft (NOAA NWPS, Jan 2). Level Low, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://water.noaa.gov/gauges/eadm7",
+      "actions": [
+        "No flood action needed; all area rivers are well below action and flood stages."
+      ],
+      "lat": 38.62,
+      "lng": -90.18,
+      "type": "flood",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "grid",
+      "name": "Power grid & Ameren outages",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "Ameren / MISO",
+      "summary": "At about 6:55 AM CST Jan 2 Ameren showed 20 customers out across Ameren Illinois and 2 across Ameren Missouri, 'blue sky' conditions. MISO grid status Normal. Level Low, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://outagemap.ameren.com/",
+      "actions": [
+        "Keep phone power banks topped up and test backup flashlights and generator fuel on your routine monthly schedule."
+      ],
+      "lat": 38.52,
+      "lng": -89.98,
+      "type": "power",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    },
+    {
+      "id": "air",
+      "name": "Air quality (St. Louis Metro)",
+      "category": "Local",
+      "level": "Low",
+      "trend": "Steady",
+      "label": "official",
+      "checkedAt": "2027-01-02T07:05:00-06:00",
+      "sourceName": "AirNow",
+      "summary": "St. Louis metro air quality was AQI 66 (Moderate, PM2.5) at 6 AM CST Jan 2, no action day (AirNow). Level Low, Steady.",
+      "date": "Jan 2 AM",
+      "source": "https://www.airnow.gov/?city=St.%20Louis&state=MO&country=USA",
+      "actions": [
+        "Normal outdoor activity is fine for most people; unusually sensitive individuals can limit prolonged heavy outdoor exertion while PM2.5 sits in Moderate."
+      ],
+      "lat": 38.62,
+      "lng": -90.18,
+      "type": "air",
+      "updatedAt": "2027-01-02T07:05:00-06:00"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NWS forecast, St. Clair County (0 active alerts at 7 AM CST)",
+      "site": "weather.gov",
+      "date": "Jan 2",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=38.52&lon=-89.98"
+    },
+    {
+      "title": "Countries hosting US troops report incoming fire as Iran retaliates",
+      "site": "stripes.com",
+      "date": "Jan 2",
+      "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html"
+    },
+    {
+      "title": "12 killed and 13 wounded in Riyadh by falling debris from Iranian missiles (AP)",
+      "site": "inquirer.com",
+      "date": "Jan 2",
+      "url": "https://www.inquirer.com/wires/ap/us-israel-target-irans-leaders-escalating-unpopular-war-tehran-retaliates-across-region-20270102.html"
+    },
+    {
+      "title": "Nearly 100 killed, 389 wounded in US and Israeli strikes, Iran's health ministry says (AP)",
+      "site": "lasvegassun.com",
+      "date": "Jan 2",
+      "url": "https://lasvegassun.com/news/2027/jan/02/nearly-100-people-killed-389-wounded-in-us-and-isr/"
+    },
+    {
+      "title": "Iran to widen attacks to ports and undersea internet cables – Reuters",
+      "site": "iranintl.com",
+      "date": "Jan 2",
+      "url": "https://www.iranintl.com/en/202701022192"
+    },
+    {
+      "title": "Iran bans tanker berthing in Gulf",
+      "site": "tradewindsnews.com",
+      "date": "Jan 2",
+      "url": "https://www.tradewindsnews.com/tankers/iran-bans-tanker-berthing-in-gulf-as-us-restarts-savage-military-campaign/2-1-2094502"
+    },
+    {
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices (Reuters)",
+      "site": "euronext.com",
+      "date": "Jan 2",
+      "url": "https://live.euronext.com/en/financial-news/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices"
+    },
+    {
+      "title": "DHS NTAS alerts feed (no active bulletin at 7 AM CST)",
+      "site": "dhs.gov",
+      "date": "Jan 2",
+      "url": "https://www.dhs.gov/ntas/"
+    },
+    {
+      "title": "Declassified intelligence on Iranian lethal plotting",
+      "site": "whitehouse.gov",
+      "date": "Jan 2",
+      "url": "https://www.whitehouse.gov/iran-evidence/"
+    },
+    {
+      "title": "CISA Iran threat overview and advisories",
+      "site": "cisa.gov",
+      "date": "Jan 2",
+      "url": "https://www.cisa.gov/topics/cyber-threats-and-advisories/advanced-persistent-threats/iran"
+    },
+    {
+      "title": "Israeli sources claim Iran's leader killed; Iran denies (live blog)",
+      "site": "timesofisrael.com",
+      "date": "Jan 2",
+      "url": "https://www.timesofisrael.com/liveblog-january-2-2027/"
+    },
+    {
+      "title": "Russian drones, bombers attack Ukraine as ceasefire ends",
+      "site": "kyivpost.com",
+      "date": "Jan 2",
+      "url": "https://www.kyivpost.com/post/94366"
+    },
+    {
+      "title": "St. Louis neighbors describe New Year's spent indoors due to gunfire",
+      "site": "firstalert4.com",
+      "date": "Jan 2",
+      "url": "https://www.firstalert4.com/2027/01/02/its-just-not-safe-st-louis-neighbors-describe-new-years-spent-indoors-due-celebratory-gunfire/"
+    },
+    {
+      "title": "Arrest made in Belleville New Year's Eve shooting (BND)",
+      "site": "dailywise.com",
+      "date": "Jan 1",
+      "url": "https://dailywise.com/city/belleville-il/arrest-made-in-belleville-new-years-eve-shooting/"
+    },
+    {
+      "title": "AAA gas prices, Illinois",
+      "site": "aaa.com",
+      "date": "Jan 2",
+      "url": "https://gasprices.aaa.com/?state=IL"
+    },
+    {
+      "title": "Ameren outage map",
+      "site": "ameren.com",
+      "date": "Jan 2",
+      "url": "https://outagemap.ameren.com/"
+    },
+    {
+      "title": "AirNow, St. Louis",
+      "site": "airnow.gov",
+      "date": "Jan 2",
+      "url": "https://www.airnow.gov/?city=St.%20Louis&state=MO&country=USA"
+    },
+    {
+      "title": "Mississippi River at St. Louis gauge",
+      "site": "water.noaa.gov",
+      "date": "Jan 2",
+      "url": "https://water.noaa.gov/gauges/eadm7"
+    },
+    {
+      "title": "USGS earthquake map",
+      "site": "usgs.gov",
+      "date": "Jan 2",
+      "url": "https://earthquake.usgs.gov/earthquakes/map/"
+    },
+    {
+      "title": "NOAA SWPC 3-day forecast",
+      "site": "swpc.noaa.gov",
+      "date": "Jan 2",
+      "url": "https://www.swpc.noaa.gov/products/3-day-forecast"
+    },
+    {
+      "title": "North Korea ICBM units to go on combat duty in January",
+      "site": "thedefensepost.com",
+      "date": "Dec 30",
+      "url": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/"
+    },
+    {
+      "title": "CDC measles HAN",
+      "site": "cdc.gov",
+      "date": "Dec 7",
+      "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+    },
+    {
+      "title": "Trump warns Cuba strike is not over",
+      "site": "foreignpolicyjournal.com",
+      "date": "Jan 1",
+      "url": "https://www.foreignpolicyjournal.com/2027/01/01/trump-warns-cuba-strike-is-not-over-as-havana-waits-for-washingtons-next-move/"
+    },
+    {
+      "title": "US measles total nears 10,000 cases",
+      "site": "cidrap.umn.edu",
+      "date": "Dec 29",
+      "url": "https://www.cidrap.umn.edu/measles/us-measles-total-nears-10000-cases"
+    },
+    {
+      "title": "CDC FluSight forecasts of flu hospital admissions",
+      "site": "cdc.gov",
+      "date": "Dec 29",
+      "url": "https://www.cdc.gov/flu-forecasting/data-vis/current-week.html"
+    },
+    {
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "site": "news.un.org",
+      "date": "Dec 30",
+      "url": "https://news.un.org/en/story/2026/12/1169090"
+    }
+  ]
+}
